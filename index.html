@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>بوابة الأمن السيبراني | فحص وتقييم</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <div class="brand">
+        <span class="dot"></span>
+        <span>CyberShield Hub</span>
+      </div>
+      <nav class="links">
+        <a href="#services">الخدمات</a>
+        <a href="#workflow">آلية العمل</a>
+        <a href="#report">تقديم بلاغ / طلب</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <span class="badge">تقييم دفاعي وتوعية أمنية</span>
+      <h1>فحص الثغرات، تحليل الروابط، وإدارة البلاغات الأمنية</h1>
+      <p>
+        واجهة تعريفية وأدوات أولية للتحقق من سلامة الروابط، توثيق البلاغات،
+        وطلب اختبارات اختراق ضمن نطاق مصرح به قانونياً.
+      </p>
+      <div class="actions">
+        <a class="btn primary" href="#report">إرسال طلب فحص</a>
+        <a class="btn ghost" href="#services">استعراض المسارات</a>
+      </div>
+    </section>
+
+    <section id="services" class="container section">
+      <h2>المسارات والخدمات</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>فحص الثغرات (Vulnerability Assessment)</h3>
+          <p>مراجعة إعدادات الويب، الرؤوس الأمنية، وتحديد نقاط الضعف الشائعة مع تقرير علاجي.</p>
+        </article>
+        <article class="card">
+          <h3>تحليل الروابط المشبوهة</h3>
+          <p>فحص مسارات إعادة التوجيه، النطاقات الحديثة، ومؤشرات التصيد قبل فتحها.</p>
+        </article>
+        <article class="card">
+          <h3>صياغة وتوثيق البلاغات</h3>
+          <p>تجهيز ملفات إثبات منظمة للبلاغات الرسمية (حسابات، نطاقات، أو تسريبات).</p>
+        </article>
+        <article class="card">
+          <h3>محاكاة التوعية (Authorized Simulation)</h3>
+          <p>اختبارات تدريب داخلية للفرق لرفع الجاهزية ضد الهندسة الاجتماعية.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="workflow" class="container section">
+      <h2>آلية العمل</h2>
+      <ol class="steps">
+        <li><strong>تحديد النطاق:</strong> تأكيد الملكية أو التفويض الكتابي قبل أي فحص.</li>
+        <li><strong>التحليل الساكن والنشط الآمن:</strong> جمع المؤشرات وتصنيف الخطورة.</li>
+        <li><strong>التقرير والإغلاق:</strong> خطوات ترقيع واضحة ومتابعة البلاغ.</li>
+      </ol>
+    </section>
+
+    <section id="report" class="container section">
+      <h2>نموذج طلب فحص أو صياغة بلاغ</h2>
+      <form id="intakeForm" class="panel">
+        <label>
+          نوع الطلب
+          <select id="type">
+            <option value="فحص ثغرات">فحص ثغرات (نطاق مصرح به)</option>
+            <option value="فحص رابط">فحص رابط مشبوه</option>
+            <option value="قالب بلاغ">تجهيز مسودة بلاغ</option>
+          </select>
+        </label>
+        <label>
+          الهدف أو الرابط (بدون بيانات حساسة)
+          <input id="target" type="text" placeholder="https://example.com" required />
+        </label>
+        <label>
+          ملاحظات مختصرة
+          <textarea id="notes" rows="3" placeholder="صف السلوك الملحوظ أو سبب البلاغ..."></textarea>
+        </label>
+        <button type="submit" class="btn primary">توليد ملخص للنسخ</button>
+        <pre id="output" class="output" hidden></pre>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>ملاحظة: الاستخدام مقتصر على الأنظمة المصرح بها والأغراض الدفاعية والتعليمية.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
